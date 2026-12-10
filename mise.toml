@@ -21,9 +21,14 @@ run = ["pnpm exec prettier --write .", "pnpm exec eslint --fix ."]
 
 # The repo lints and formats with its own built config.
 [tasks.check]
-description = "Typecheck, then check formatting and lint"
+description = "Typecheck, check formatting and lint, and check added lines for real data"
 depends = ["build"]
-run = ["pnpm exec tsc -p tsconfig.json", "pnpm exec prettier --check .", "pnpm exec eslint ."]
+run = [
+  "pnpm exec tsc -p tsconfig.json",
+  "pnpm exec prettier --check .",
+  "pnpm exec eslint .",
+  "node dist/check-public-data.js",
+]
 
 [tasks.test]
 description = "Run unit tests"

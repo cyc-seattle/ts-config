@@ -1,0 +1,6 @@
+# Values test/check-public-data.test.ts expects the check to fail. None belongs to a real record or person,
+# and 206-123-4567 can't be dialed: no exchange starts with 1.
+12345678-9abc-4def-8123-456789abcdef
+@sailing.org
+@sailing.com
+206-123-4567
