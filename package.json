@@ -19,7 +19,14 @@
     "node": ">=22"
   },
   "packageManager": "pnpm@10.34.9",
+  "bin": {
+    "cyc-check-public-data": "./dist/check-public-data.js"
+  },
   "exports": {
+    "./check-public-data": {
+      "types": "./dist/check-public-data.d.ts",
+      "default": "./dist/check-public-data.js"
+    },
     "./eslint": {
       "types": "./dist/eslint.d.ts",
       "default": "./dist/eslint.js"

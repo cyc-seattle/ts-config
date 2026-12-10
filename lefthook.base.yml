@@ -7,3 +7,6 @@ pre-commit:
     - name: eslint
       glob: "*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}"
       run: pnpm exec eslint --no-warn-ignored {staged_files}
+    # Imported by package name, so it also runs in this repo, which doesn't install itself.
+    - name: public-data
+      run: node -e "import('@cyc-seattle/ts-config/check-public-data').then((m) => { process.exitCode = m.main(['--staged']); })"
