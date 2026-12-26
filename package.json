@@ -18,7 +18,7 @@
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "bin": {
     "cyc-check-public-data": "./dist/check-public-data.js"
   },
